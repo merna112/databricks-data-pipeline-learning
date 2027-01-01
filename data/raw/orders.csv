@@ -1,0 +1,13 @@
+order_id,customer_id,product,quantity,unit_price,order_date,status
+1001,C001,Keyboard,2,750.00,2027-01-01,completed
+1002,C002,Mouse,1,350.50,2027-01-01,completed
+1003,C001,Monitor,1,6500.00,2027-01-02,completed
+1003,C001,Monitor,1,6500.00,2027-01-02,completed
+1004,C003,USB Cable,3,120.00,2027-01-02,completed
+1005,C004,Laptop Stand,1,900.00,2027-01-03,cancelled
+1006,C002,Keyboard,1,750.00,2027-01-03,completed
+1007,C999,Mouse,1,350.50,2027-01-03,completed
+1008,C003,Monitor,-1,6500.00,2027-01-03,completed
+1009,C004,Mouse,2,not-a-price,2027-01-03,completed
+1010,,Keyboard,1,750.00,2027-01-03,completed
+1011,C005,USB Cable,5,120.00,2027-01-04,completed
